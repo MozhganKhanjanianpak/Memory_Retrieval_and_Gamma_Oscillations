@@ -1,6 +1,7 @@
-# Structured Inputs Trigger Gamma Bursts and Rapid Retrieval in Modular Neural Networks
+# Structured Inputs Trigger Gamma Bursts and Rapid Selective Recruitment in Modular Neural Networks
 
-This repository contains the simulation and analysis codes accompanying the manuscript **“Structured inputs trigger gamma bursts and rapid retrieval in modular neural networks,”** which is currently **under review**.
+This repository contains the simulation and analysis codes accompanying the manuscript **“Structured inputs trigger gamma bursts and rapid selective recruitment in modular
+neural networks,”** which is currently **under review**.
 
 The repository provides the computational materials required to reproduce the main simulation and analysis procedures associated with the study of stimulus-driven activity and retrieval in modular neuronal networks.
 
